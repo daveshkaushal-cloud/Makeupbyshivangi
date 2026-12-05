@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/gilded-glow_eefc1198._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__d823c144._.js")
+R.c("server/chunks/ssr/f4243_next_dist_esm_build_templates_app-page_8aa30993.js")
+R.c("server/chunks/ssr/[root-of-the-server]__d8049d02._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__24f03f07._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__4a967f54._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__3a36e2b6._.js")
+R.c("server/chunks/ssr/f4243_next_dist_client_components_6b7fc2d2._.js")
+R.c("server/chunks/ssr/f4243_next_dist_client_components_builtin_forbidden_a0373274.js")
+R.c("server/chunks/ssr/gilded-glow__next-internal_server_app__not-found_page_actions_e8803164.js")
+R.m(20555)
+module.exports=R.m(20555).exports
