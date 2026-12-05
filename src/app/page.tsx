@@ -1,31 +1,31 @@
-'use client'
+import { Navbar } from "@/components/Navbar";
+import { Hero } from "@/components/Hero";
+import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
+import { PortfolioGallery } from "@/components/PortfolioGallery";
+import { PackagesSection } from "@/components/PackagesSection";
+import { FeatureWall } from "@/components/FeatureWall";
+import { VanityShowcase } from "@/components/VanityShowcase";
+import { AboutArtist } from "@/components/AboutArtist";
+import { BookingSection } from "@/components/BookingSection";
+import { Footer } from "@/components/Footer";
+import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
-export default function Home() {
+export default function Page() {
   return (
-    <div style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      minHeight: '100vh',
-      gap: '2rem',
-      padding: '1rem'
-    }}>
-      <div style={{
-        position: 'relative',
-        width: '6rem',
-        height: '6rem'
-      }}>
-        <img
-          src="/logo.svg"
-          alt="Z.ai Logo"
-          style={{
-            width: '100%',
-            height: '100%',
-            objectFit: 'contain'
-          }}
-        />
-      </div>
+    <div className="flex min-h-screen flex-col bg-cream">
+      <Navbar />
+      <main className="flex-1">
+        <Hero />
+        <BeforeAfterSlider />
+        <PortfolioGallery />
+        <PackagesSection />
+        <FeatureWall />
+        <VanityShowcase />
+        <AboutArtist />
+        <BookingSection />
+      </main>
+      <Footer />
+      <FloatingWhatsApp />
     </div>
-  )
+  );
 }

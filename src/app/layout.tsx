@@ -1,37 +1,56 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Cormorant_Garamond, Alex_Brush, Montserrat } from "next/font/google";
 import "./globals.css";
-import { Toaster } from "@/components/ui/toaster";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const cormorant = Cormorant_Garamond({
+  variable: "--font-cormorant",
   subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const alexBrush = Alex_Brush({
+  variable: "--font-alex-brush",
   subsets: ["latin"],
+  weight: ["400"],
+  display: "swap",
+});
+
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
-  description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
-  keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
-  authors: [{ name: "Z.ai Team" }],
-  icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
-  },
+  title: "Gilded Glow by Shivangi | Bridal & Editorial Makeup Artist",
+  description:
+    "Timeless bridal radiance crafted for your forever. Luxury HD & airbrush bridal makeup by Shivangi — pan-India & destination weddings. Charlotte Tilbury, NARS, Dior, MAC vanity.",
+  keywords: [
+    "Indian bridal makeup artist",
+    "bridal makeup Delhi",
+    "HD bridal makeup",
+    "airbrush makeup",
+    "destination wedding makeup",
+    "Shivangi makeup artist",
+    "Gilded Glow",
+    "editorial makeup India",
+    "sangeet makeup",
+    "reception makeup",
+  ],
+  authors: [{ name: "Shivangi — Gilded Glow" }],
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "Gilded Glow by Shivangi | Bridal & Editorial Makeup Artist",
+    description:
+      "Timeless bridal radiance, crafted for your forever. Pan-India & destination weddings.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
+    title: "Gilded Glow by Shivangi",
+    description: "Timeless bridal radiance, crafted for your forever.",
   },
 };
 
@@ -41,12 +60,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
-      >
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${cormorant.variable} ${alexBrush.variable} ${montserrat.variable}`}
+    >
+      <body className="font-sans antialiased bg-cream text-espresso">
         {children}
-        <Toaster />
       </body>
     </html>
   );
